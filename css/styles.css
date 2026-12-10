@@ -827,6 +827,11 @@ footer .common-links .socials .twitter-logo {
   color: var(--noche);
 }
 
+.external-logo {
+  height: 3rem;
+  width: auto;
+}
+
 /* Tablet */
 @media screen and (min-width: 501px) {
   .logo-alt {
